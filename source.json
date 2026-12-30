@@ -1,6 +1,16 @@
 {
   "owner": "kentaro-m",
   "repo": "auto-assign-action",
-  "version": "",
-  "url": "https://github.com/kentaro-m/auto-assign-action"
+  "version": "v2.0.3",
+  "commit_sha": "fff4f6d82f5bbbffbd8e8bbdf0ce647976915e30",
+  "url": "https://github.com/kentaro-m/auto-assign-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/kentaro-m/auto-assign-action/v2.0.3/sha256-40bdf6b9cda8391d80247728571438e8ef1aa9f9281699e7067f55a167d0ed64.tar.gz",
+    "sha256": "40bdf6b9cda8391d80247728571438e8ef1aa9f9281699e7067f55a167d0ed64",
+    "size_bytes": 507797
+  }
 }
