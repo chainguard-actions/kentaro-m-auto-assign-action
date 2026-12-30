@@ -14,6 +14,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v2.0.1 | [`v2.0.1`](https://github.com/chainguard-actions/kentaro-m-auto-assign-action/tree/v2.0.1) | [`a6d59ad`](https://github.com/kentaro-m/auto-assign-action/commit/a6d59add3a817df08cafa9b166367768d2c337f8) | [`HARDENING.md`](https://github.com/chainguard-actions/kentaro-m-auto-assign-action/blob/v2.0.1/HARDENING.md) |
 | v2.0.2 | [`v2.0.2`](https://github.com/chainguard-actions/kentaro-m-auto-assign-action/tree/v2.0.2) | [`0a2c53d`](https://github.com/kentaro-m/auto-assign-action/commit/0a2c53d3721e4c5cfcce6afd4014aecc337979f6) | [`HARDENING.md`](https://github.com/chainguard-actions/kentaro-m-auto-assign-action/blob/v2.0.2/HARDENING.md) |
 | v2.0.3 | [`v2.0.3`](https://github.com/chainguard-actions/kentaro-m-auto-assign-action/tree/v2.0.3) | [`fff4f6d`](https://github.com/kentaro-m/auto-assign-action/commit/fff4f6d82f5bbbffbd8e8bbdf0ce647976915e30) | [`HARDENING.md`](https://github.com/chainguard-actions/kentaro-m-auto-assign-action/blob/v2.0.3/HARDENING.md) |
+| v2.0.4 | [`v2.0.4`](https://github.com/chainguard-actions/kentaro-m-auto-assign-action/tree/v2.0.4) | [`eef500d`](https://github.com/kentaro-m/auto-assign-action/commit/eef500d62116b923aa923a578719182044a71bd2) | [`HARDENING.md`](https://github.com/chainguard-actions/kentaro-m-auto-assign-action/blob/v2.0.4/HARDENING.md) |
 
 ## Privacy
 
